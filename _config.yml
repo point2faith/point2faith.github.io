@@ -1,8 +1,8 @@
 # site settings
-title: Faith Baptist Church
+title: Chapel Point
 subtitle: Commercial Point
-email: point2faith@gmail.com
-description: We're a Bible-believing and Bible-preaching Baptist church.
+email: info@villagechapel.org
+description: We're a Bible-believing and Bible-preaching church.
 baseurl: # the subpath of your site, e.g. /blog
 url: https://www.point2faith.org
 author:
@@ -11,7 +11,7 @@ city: Commercial Point
 state: OH
 zip_code: 43116
 country: United States of America
-phone: (614) 877-3306
+phone:
 
 # homepage tiles
 tiles-source: pages # accepts "posts" or "pages"
@@ -19,7 +19,7 @@ tiles-count: 4
 
 # social settings
 500px_url:
-facebook_url: https://www.facebook.com/point2faith/
+facebook_url:
 github_url:
 gitlab_url:
 googleplus_url:
@@ -28,8 +28,8 @@ linkedin_url:
 pinterest_url:
 slack_url:
 twitter_url:
-directory_url: http://directory.instantchurchdirectory.com/73854110/churchdirectory.pdf
-calendar_url: https://www.mychurchevents.com/calendar/73815949
+directory_url:
+calendar_url:
 
 # build settings
 markdown: kramdown
